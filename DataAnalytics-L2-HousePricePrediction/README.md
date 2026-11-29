@@ -57,7 +57,18 @@ DataAnalytics-L2-HousePricePrediction/
 ```
 
 ## Results
-Both Linear Regression and Random Forest models were trained and evaluated. The best-performing model was selected based on its R² score and prediction errors.
+
+Both Linear Regression and Random Forest Regressor models were trained and evaluated.
+
+### Model Performance
+
+| Model | MAE | RMSE | R² Score |
+|---|---:|---:|---:|
+| Linear Regression | 1103853 | 1482039 | 0.5655 |
+| Random Forest | 1068399 | 1461517 | 0.5774 |
+
+Random Forest performed slightly better than Linear Regression, with lower MAE and RMSE and a higher R² score. Therefore, Random Forest was selected as the final model.
+
 
 ## Conclusion
 This project demonstrates how Machine Learning can be used to predict house prices based on property features. It also provides practical experience in data analysis, visualization, preprocessing and model evaluation.
